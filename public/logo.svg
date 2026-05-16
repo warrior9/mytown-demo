@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <!-- Background -->
+  <rect width="240" height="240" rx="52" fill="#6566BA"/>
+
+  <!-- Building silhouette (white) -->
+  <!--
+    Shape: two-building skyline
+    Left  = tall   (x:38–105, y:42–168)
+    Right = short  (x:105–190, y:82–168)
+    Connected at base; upper-right of left building steps down to meet right building
+  -->
+  <path d="
+    M 42  168
+    L 42  48
+    Q 42  42  48  42
+    L 99  42
+    Q 105 42  105 48
+    L 105 82
+    L 142 82
+    Q 148 82  148 88
+    L 148 168
+    Z
+  " fill="white"/>
+
+  <!-- Pixel dots cut into right (shorter) building — 2×2 grid -->
+  <rect x="113" y="96"  width="13" height="13" rx="2.5" fill="#6566BA"/>
+  <rect x="131" y="96"  width="13" height="13" rx="2.5" fill="#6566BA"/>
+  <rect x="113" y="114" width="13" height="13" rx="2.5" fill="#6566BA"/>
+  <rect x="131" y="114" width="13" height="13" rx="2.5" fill="#6566BA"/>
+
+  <!-- "My Town" wordmark -->
+  <text
+    x="120" y="205"
+    text-anchor="middle"
+    font-family="'Apple SD Gothic Neo','Noto Sans KR','Helvetica Neue',Arial,sans-serif"
+    font-size="34"
+    font-weight="700"
+    letter-spacing="0.5"
+    fill="white"
+  >My Town</text>
+</svg>

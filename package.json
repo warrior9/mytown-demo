@@ -1,0 +1,14 @@
+{
+  "name": "timy-demo",
+  "version": "1.0.0",
+  "description": "TIMY 안면인식 단말기 데모 - 사용자 등록 모바일 웹",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "mock": "node mock-timy.js",
+    "demo": "node mock-timy.js & sleep 1 && node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
